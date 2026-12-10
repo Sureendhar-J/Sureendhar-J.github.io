@@ -115,9 +115,9 @@
       subtitle: 'College Academic Scheduling Web Application',
       url: 'https://github.com/Sureendhar-J/automated-timetable-generator',
       highlights: [
-        'Built with Core Java 8 and the built-in JDK HttpServer (no Spring Boot or external database required).',
-        'Constraint-aware Genetic Algorithm preventing faculty, room, and section clashes.',
-        'Multi-view web UI to manage departments, faculty, subjects, and rooms, plus CSV export and print view.'
+        'Built with Core Java 8 and JDK HttpServer (zero Spring Boot, zero database, local file persistence).',
+        'HOD admin portal with official B.Tech IT/CSE curriculum catalog and automatic staff load balancing (excluding HOD/Asst HOD).',
+        'Complete & Telecast workflow publishing login-free shareable schedule links for Staff and Students.'
       ]
     }
   };
