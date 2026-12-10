@@ -115,9 +115,9 @@
       subtitle: 'College Academic Scheduling Web Application',
       url: 'https://github.com/Sureendhar-J/automated-timetable-generator',
       highlights: [
-        'Built with Core Java 8, Servlets, JSP, and Apache Tomcat 9 (no external database required).',
-        'Constraint-based scheduling engine preventing faculty, room, and section clashes.',
-        'Clean web UI to configure subjects, faculty, and classrooms and render weekly grids.'
+        'Built with Core Java 8 and the built-in JDK HttpServer (no Spring Boot or external database required).',
+        'Constraint-aware Genetic Algorithm preventing faculty, room, and section clashes.',
+        'Multi-view web UI to manage departments, faculty, subjects, and rooms, plus CSV export and print view.'
       ]
     }
   };
