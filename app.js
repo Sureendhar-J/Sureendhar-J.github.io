@@ -115,9 +115,9 @@
       subtitle: 'College Academic Scheduling Web Application',
       url: 'https://github.com/Sureendhar-J/automated-timetable-generator',
       highlights: [
-        'Zero-login Core Java 8 & JDK HttpServer app (no Spring Boot, no database, local file persistence).',
-        '1-step Staff CSV automation: parses expertise, staff links, and notice-period flags while excluding HOD/Asst HOD & notice-period staff.',
-        'Genetic Algorithm solver with B.Tech IT/CSE curriculum catalog and login-free Telecast links for Staff & Students.'
+        'Core Java 8 & JDK HttpServer app (no database, local file persistence) supporting 4 years × 2 classes across Odd & Even semesters.',
+        'Staff CSV automation: shortlists Senior/Mid/Junior faculty by experience tier, matches expertise, and skips HOD/Asst HOD & notice-period staff.',
+        'Genetic Algorithm solver with B.Tech IT/CSE curriculum catalog and shareable Telecast links for Staff & Students.'
       ]
     }
   };
